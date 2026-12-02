@@ -56,6 +56,7 @@ const Contact = () => {
         access_key: import.meta.env.VITE_WEB3FORMS_ACCESS_KEY,
         name: `${formData.firstName} ${formData.lastName}`,
         email: formData.email,
+        replyto: formData.email,
         message: formData.message,
         subject: "New Contact Enquiry - Jothi Software Solutions",
       }),
@@ -63,7 +64,11 @@ const Contact = () => {
 
     const result = await response.json();
 
+    console.log("Web3Forms response:", result);
+
     if (result.success) {
+      alert("Message sent successfully!");
+
       setSubmitted(true);
       setFormData({
         firstName: "",
@@ -73,10 +78,11 @@ const Contact = () => {
       });
       setErrors({});
     } else {
-      alert("Unable to send your message. Please try again.");
+      alert(result.message || "Message sending failed!");
     }
   } catch (error) {
-    alert("Something went wrong. Please try again.");
+    console.error("Email error:", error);
+    alert("Something went wrong. Check the browser console.");
   }
 };
 
