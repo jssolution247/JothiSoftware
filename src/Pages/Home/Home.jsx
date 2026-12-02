@@ -7,6 +7,7 @@ import Whyus from "../../components/Whyus/Whyus";
 import Testimonials from "../../components/Testimonials/Testimonials";
 import Contact from "../Contact/Contact";
 import Team from "../Team/Team";
+import Gallery from "../Gallery/Gallery";
 
 
 function Home() {
@@ -17,6 +18,7 @@ function Home() {
       <Services />
       <About />
       <Whyus />
+      <Gallery />
       <Testimonials />
       <Team />
       <Contact />
