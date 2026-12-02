@@ -19,9 +19,9 @@ const Hero = () => {
   Your Digital Growth Partner From <span>Ideas to Impact</span>
 </h1>
 
-        <p className="hero-subtitle" style={{ fontFamily: 'Arial, sans-serif', fontSize: '18px', lineHeight: '1.5' }}>
-          <TypingText />
-        </p>
+        <div className="hero-subtitle">
+  <TypingText />
+</div>
 
         <p className="hero-description" style={{ fontFamily: 'Arial, sans-serif', fontSize: '16px', lineHeight: '1.5' }}>
           We help businesses grow with strategic digital marketing, web
