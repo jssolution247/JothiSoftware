@@ -51,6 +51,17 @@ function Navbar() {
             Career
           </NavLink> */}
 
+
+<NavLink
+  to="/gallery"
+  className={({ isActive }) =>
+    isActive ? "nav-link active" : "nav-link"
+  }
+>
+  Gallery
+</NavLink>
+
+
           <NavLink to="/contact" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
             Contact
           </NavLink>

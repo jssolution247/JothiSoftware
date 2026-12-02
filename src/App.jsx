@@ -9,6 +9,7 @@ import Services from "./Pages/Services/Services";
 import Contact from "./Pages/Contact/Contact";
 import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
 import Team from "./Pages/Team/Team";
+import Gallery from "./Pages/Gallery/Gallery";
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
         <Route path="/services" element={<Services />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/team" element={<Team />} />
+        <Route path="/gallery" element={<Gallery />} />
       </Routes>
 
       <Footer />
