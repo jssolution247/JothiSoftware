@@ -1,4 +1,5 @@
-import { HashRouter, Routes, Route } from "react-router-dom";
+
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar/Navbar";
 import Footer from "./components/Footer/Footer";
@@ -17,10 +18,9 @@ import Product from "./Pages/Product/Product";
 
 function App() {
   return (
-    <HashRouter>
+    <BrowserRouter>
       <Navbar />
       <ScrollToTop />
-
 
       <Routes>
         <Route path="/" element={<Home />} />
@@ -36,7 +36,7 @@ function App() {
       </Routes>
 
       <Footer />
-    </HashRouter>
+    </BrowserRouter>
   );
 }
 
