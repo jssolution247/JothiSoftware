@@ -246,6 +246,107 @@
   transition: 0.2s ease;
 }
 
+
+
+/* JSS BRAND THEME - COMBO WEBSITE */
+
+.combo-page {
+  background: #ffffff;
+}
+
+.combo-hero {
+  background: #fff5ed;
+}
+
+.combo-label {
+  color: #f16b55;
+}
+
+.combo-hero h1 {
+  color: #302b2b;
+}
+
+.combo-hero h1 span {
+  color: #f16b55;
+}
+
+.combo-hero p {
+  color: #746b67;
+}
+
+/* Table */
+.combo-table-wrapper {
+  box-shadow: 0 10px 35px rgba(48, 43, 43, 0.08);
+}
+
+.combo-table thead {
+  background: #302b2b;
+}
+
+.combo-table th {
+  background: #302b2b;
+  color: #ffffff;
+}
+
+.combo-feature-heading span {
+  color: #f16b55;
+}
+
+.combo-plan-name {
+  color: #ffb29e;
+}
+
+.combo-plan-price {
+  color: #ff947e;
+}
+
+.combo-plan-tax {
+  color: #ffffff;
+}
+
+/* Table body */
+.combo-table td {
+  color: #302b2b;
+  border-bottom: 1px solid #f2ddd5;
+}
+
+.combo-feature-name {
+  background: #fff0e9;
+  color: #302b2b !important;
+}
+
+.combo-table tbody tr:nth-child(odd) td:not(.combo-feature-name) {
+  background: #fff5ed;
+}
+
+.combo-table tbody tr:nth-child(even) td:not(.combo-feature-name) {
+  background: #ffffff;
+}
+
+/* Highlight */
+.combo-highlight-row td:not(.combo-feature-name) {
+  color: #f16b55;
+}
+
+/* Final price */
+.combo-final-price-row td {
+  background: #fff0e9 !important;
+}
+
+.combo-final-price-row strong {
+  color: #302b2b;
+}
+
+.combo-final-price-row del {
+  color: #93847d;
+}
+
+/* Hover */
+.combo-table tbody tr:not(.combo-final-price-row):hover td {
+  background: #ffe5da !important;
+}
+
+
 /* =========================
    RESPONSIVE
 ========================= */

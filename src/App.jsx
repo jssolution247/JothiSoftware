@@ -13,6 +13,7 @@ import Gallery from "./Pages/Gallery/Gallery";
 import Prices from "./Pages/Price/Price";
 import DynamicWebsite from "./Pages/Price/DynamicWebsite";
 import ComboPack from "./Pages/Price/ComboPack";
+import Product from "./Pages/Product/Product";
 
 function App() {
   return (
@@ -28,9 +29,10 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/team" element={<Team />} />
         <Route path="/gallery" element={<Gallery />} />
-        <Route path="/prices" element={<Prices />} />
-        <Route path="/dynamic-website" element={<DynamicWebsite />} />
-        <Route path="/combo-pack" element={<ComboPack />} />
+        <Route path="/price" element={<Prices />} />
+        <Route path="/price/dynamic-website" element={<DynamicWebsite />} />
+        <Route path="/price/combo-pack" element={<ComboPack />} />
+        <Route path="/product" element={<Product />} />
       </Routes>
 
       <Footer />

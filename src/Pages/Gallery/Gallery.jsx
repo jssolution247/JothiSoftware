@@ -1,6 +1,7 @@
 
 import image1 from "../../assets/events/mou-exchange-1.jpeg";
 import image2 from "../../assets/events/mou-exchange-2.jpeg";
+import Reveal from "../../components/Reveal/Reveal";
 
 import "./Gallery.css";
 
@@ -22,6 +23,7 @@ function Gallery() {
 
   return (
     <section className="gallery-page">
+      <Reveal direction="up">
       <div className="gallery-header">
         <span className="gallery-tag">OUR EVENTS</span>
         <h1>Events & Gallery</h1>
@@ -45,6 +47,7 @@ function Gallery() {
           </div>
         ))}
       </div>
+      </Reveal>
     </section>
   );
 }

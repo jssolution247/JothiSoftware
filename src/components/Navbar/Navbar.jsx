@@ -42,6 +42,7 @@ function Navbar() {
           <NavLink to="/price" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
             Price
           </NavLink>
+          
 
           <NavLink to="/team" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
             Team

@@ -24,7 +24,7 @@ const DynamicWebsite = () => {
       name: "Platinum",
       price: "Contact us",
       oldPrice: "",
-      finalPrice: "Call Us",
+      finalPrice: <a href="mailto:jssolution247@gmail.com" style={{color:"black", "text-decoration": "none"}}>Contact Us</a>,
     },
   ];
 

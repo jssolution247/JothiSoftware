@@ -92,7 +92,7 @@
 .price-grid {
   max-width: 1200px;
   margin: auto;
-
+  margin-left: 400px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 25px;
@@ -258,4 +258,92 @@
     min-height: auto;
   }
 
+}
+
+
+/* JSS BRAND THEME - PRICE PAGE */
+
+.price-page {
+  background: #ffffff;
+}
+
+.price-hero {
+  background: #fff5ed;
+}
+
+.price-label {
+  color: #f16b55;
+}
+
+.price-hero h1 span {
+  color: #f16b55;
+}
+
+.price-hero p {
+  color: #746b67;
+}
+
+/* Price section */
+.price-section {
+  padding: 70px 5% 100px;
+  background: #ffffff;
+}
+
+.price-header > span {
+  color: #f16b55;
+}
+
+.price-header h2 {
+  color: #302b2b;
+}
+
+.price-header h2 span {
+  color: #f16b55;
+}
+
+.price-header p {
+  color: #746b67;
+}
+
+/* Cards */
+.price-card {
+  background: #ffffff;
+  border: 1px solid #f2ddd5;
+  box-shadow: 0 10px 30px rgba(48, 43, 43, 0.06);
+}
+
+.price-card:hover {
+  border-color: #f16b55;
+  box-shadow: 0 20px 45px rgba(241, 107, 85, 0.15);
+}
+
+.price-icon {
+  background: #fff0e9;
+  color: #f16b55;
+}
+
+.price-card h3 {
+  color: #302b2b;
+}
+
+.price-card > p {
+  color: #746b67;
+}
+
+.price-card-footer {
+  border-top: 1px solid #f2ddd5;
+}
+
+.price-card-footer > span {
+  color: #302b2b;
+}
+
+/* Button */
+.price-card-footer a {
+  background: #f16b55;
+  color: #ffffff;
+}
+
+.price-card-footer a:hover {
+  background: #302b2b;
 }

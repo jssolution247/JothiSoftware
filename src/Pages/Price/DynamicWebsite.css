@@ -330,6 +330,113 @@
 }
 
 
+
+/* JSS BRAND THEME - DYNAMIC WEBSITE */
+
+.dynamic-page {
+  background: #ffffff;
+  color: #302b2b;
+}
+
+.dynamic-hero {
+  background: #fff5ed;
+}
+
+.dynamic-label {
+  color: #f16b55;
+}
+
+.dynamic-hero h1 {
+  color: #302b2b;
+}
+
+.dynamic-hero h1 span {
+  color: #f16b55;
+}
+
+.dynamic-hero p {
+  color: #746b67;
+}
+
+/* Table */
+.dynamic-table-wrapper {
+  box-shadow: 0 10px 35px rgba(48, 43, 43, 0.08);
+}
+
+.dynamic-table thead th {
+  background: #302b2b;
+  color: #ffffff;
+}
+
+.feature-heading span {
+  color: #f16b55;
+}
+
+.plan-name {
+  color: #ffb29e;
+}
+
+.plan-price {
+  color: #ff947e;
+}
+
+.plan-tax {
+  color: #ffffff;
+}
+
+/* Table rows */
+.dynamic-table tbody tr:nth-child(odd) {
+  background: #fff5ed;
+}
+
+.dynamic-table tbody tr:nth-child(even) {
+  background: #ffffff;
+}
+
+.dynamic-table td {
+  border-right: 1px solid #f2ddd5;
+  color: #302b2b;
+}
+
+.feature-name {
+  color: #504541 !important;
+}
+
+/* Check and cross */
+.feature-check {
+  border-color: #f16b55;
+  color: #f16b55;
+}
+
+.feature-cross {
+  border-color: #b9aaa3;
+  color: #b9aaa3;
+}
+
+.feature-text {
+  color: #504541;
+}
+
+/* Final price */
+.final-price-row td {
+  background: #fff0e9 !important;
+}
+
+.final-price-row strong {
+  color: #302b2b;
+}
+
+.final-price-row del {
+  color: #93847d;
+}
+
+/* Hover */
+.dynamic-table tbody tr:not(.final-price-row):hover td {
+  background: #ffe5da;
+}
+
+
+
 /* =========================================
    TABLET
 ========================================= */
