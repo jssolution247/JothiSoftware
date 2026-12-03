@@ -47,8 +47,10 @@ const Footer = () => {
             <h5>Company</h5>
             <ul>
               <li><a href="#about">About Us</a></li>
-              <li><a href="#portfolio">Portfolio</a></li>
-              <li><a href="#why-us">Why Choose Us</a></li>
+              <li><a href="#team">Our Team</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="/prices">Pricing</a></li>
               <li><a href="#services">Our Services</a></li>
             </ul>
           </div>
